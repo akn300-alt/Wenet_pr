@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Distance Calculator</title>
+</head>
+
+<body>
+
+    <h2>Distance Between Two Points</h2>
+
+    <form action="calc.php" method="get" target="resultFrame">
+
+        <h3>Point 1</h3>
+
+        <label for="x1">X1:</label>
+        <input type="number" id="x1" name="x1"
+               step="any" required>
+        <br><br>
+
+        <label for="y1">Y1:</label>
+        <input type="number" id="y1" name="y1"
+               step="any" required>
+        <br><br>
+
+        <h3>Point 2</h3>
+
+        <label for="x2">X2:</label>
+        <input type="number" id="x2" name="x2"
+               step="any" required>
+        <br><br>
+
+        <label for="y2">Y2:</label>
+        <input type="number" id="y2" name="y2"
+               step="any" required>
+        <br><br>
+
+        <button type="submit">Calculate Distance</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Calculation Result</h2>
+
+    <iframe name="resultFrame"
+            width="600"
+            height="300"
+            title="Calculation Result">
+    </iframe>
+
+</body>
+
+</html>
